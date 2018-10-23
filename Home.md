@@ -18,7 +18,7 @@ NucDetect can be easily used by importing the `Detector` class and providing ima
     det = Detector()
     key = det.load_image(url_to_image_file, names=("DAPI", "APC", "FITC"))
 
-The key variable is thereby import to obtain the results of the provided image, the parameter `names` is simply used to rename the channels in the output file.
+The key variable is thereby important to obtain the results of the provided image, the parameter `names` is simply used to rename the channels in the output file.
 
 To start the image analysis, a simple call to
 
