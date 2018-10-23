@@ -4,7 +4,7 @@ NucDetect is a Python package that is designed to identify the typical protein f
 ## How does it work?
 NucDetect uses an algorithmic approach for the identification of both the nuclei and foci. Thereby, following steps are performed:
 
-1. Thresholding of each channel. Thereby, two different approaches are used for nuclei and foci: Whilst the nuclei (which are assumed to be found on the blue channel) is thresholded using the [https://ieeexplore.ieee.org/document/366472?arnumber=366472](Triangle Thresholding Method), both foci channel are thresholded used a local thresholding method based on each individual nucleus to identify foci whilst ignoring unspecific noise.
+1. Thresholding of each channel. Thereby, two different approaches are used for nuclei and foci: Whilst the nuclei (which are assumed to be found on the blue channel) is thresholded using the Triangle Thresholding Method, both foci channel are thresholded used a local thresholding method based on each individual nucleus to identify foci whilst ignoring unspecific noise.
 1. Calculation of euclidean distance maps of each channel
 1. Determination of local maxima
 1. Labeling of the determined maxima
