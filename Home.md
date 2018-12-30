@@ -1,3 +1,4 @@
+![NucDetect Logo combined with text reading "NucDetect"](https://github.com/SilMon/NucDetect/blob/master/Nucleus/gui/banner_norm.png)
 # What is NucDetect?
 NucDetect is a Python package that is designed to identify the typical protein foci which which can be observed after DNA double strand breaks (such as γH2AX foci). It uses fluorescence images to to identify and quantify the nucleus and foci on both the red and green channel. The results can be either obtained as image with marked nuclei and foci, as .csv file or both. The results can be also printed into the console for easy use with other programs.
 
