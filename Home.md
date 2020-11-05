@@ -17,7 +17,7 @@ Every component of the UI has an assigned tooltiup. If you do not know what a sp
 The main window will be shown on start of the program. It contains the main toolbar (upper row of buttons), the result table (shows the analysis results), the image list (a list of all images found in the folder User/NucDetect/images) and the image toolbar (row of buttons below the image list). 
 ![Main Window](https://github.com/SilMon/NucDetect_Additional_Data/blob/main/WIKI/main_window.png)
 
-#### Main Toolbar
+### Main Toolbar
 The Main Toolbar contains following buttons (from left to right): 
 - Load Image: Opens a selection dialog to load an image that is not placed in the images folder
 - Experiments: Opens the experiment dialog
@@ -29,7 +29,7 @@ The Main Toolbar contains following buttons (from left to right):
 - Settings: Opens the settings dialog
 
 
-#### Images List and Toolbar
+### Images List and Toolbar
 The Images Toolbar contains following buttons (from left to right): 
 - Analyse: analyse the selected image. This will open the analysis settings dialog
 - Analyse All: analyse all images in the image list. This will open the analysis settings dialog
@@ -39,6 +39,6 @@ The Images Toolbar contains following buttons (from left to right):
 
 Images placed in the folder User/NucDetect/images will be automatically loaded and shown in the image list. If no images are added to the folder User/NucDetect/images, the user needs to place images there and press the reload button (two arrows forming a circle). This can also be used if new images are placed inside the Images folder whilst the program is open. 
 
-#### Progress bar
+### Progress bar
 The progress bar can be found at the bottom of the main window. It will show the analysis or loading progress.
 
