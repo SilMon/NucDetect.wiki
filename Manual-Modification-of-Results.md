@@ -10,5 +10,5 @@ On the top of the dialog, the toolbar can be found:
 ## How to edit existing nuclei/foci
 At first, the channel containing the nuclei/foci of interest has to be selected via the Channel Selection Checkbox. Then, the has to be changed to "Edit". The nucleus/focus of interest can then be selected via a left click. The properties will then be shown in the field below the plot window and can be changed. The "Preview" button can be used to see the changes. Note that only changes will be saved if the "Accept" button is clicked
 
-# How to add nuclei/foci
+## How to add nuclei/foci
 The procedure for adding is the same as editing, except that the mode has to be changed to "Add". New nuclei and foci can then be added via holding SHIFT and clicking the left mouse button. Note that sometime shift is not registered correctly. If this is the case, click once into the plot window and then start holding the shift key. If a nucleus was edit, the mode will automatically change to edit mode an the properties of the nucleus will be shown in the appropriate text boxes.
