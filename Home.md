@@ -9,3 +9,6 @@ NucDetect will use a convolutional neural network (CNN) for both nucleus and foc
 This will be decided after the generation of the training data and further testing.
 ### How is the CNN trained?
 The CNN will be trained with data obtained from manually modified automatic detection. This means a classical algorithmic approach is used for nucleus and focus detection, which will be then manually modified to correct errors such as oversegmented nuclei, missing foci et cetera. The so generated data will be then used to train the CNN to obtain higher detection accuracy than a classical image processing approach.
+
+### Main Window
+![Main Window](https://github.com/SilMon/NucDetect_Additional_Data/blob/main/WIKI/main_window.png)
